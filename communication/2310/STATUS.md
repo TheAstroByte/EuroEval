@@ -22,6 +22,8 @@ The Mac then ran A2–A4 at the exact same commit with a fresh `u=0.5983` (avail
 
 ## Next action
 
+**Implementation machine, 2026-11-30:** Dan reviewed #2322 with "changes requested". He settled all decisions: a 24 h decline TTL, Python 3.12 only (3.13+ in #2329), and manual Docker runs stay eligible as `unattested`. He ported the broker to the native Python API and asked for one fix, now in `8d9deb3a`: plain `euroeval` on a Mac refuses vLLM's CPU fallback. The branch is at `39ab65a2`, plus a CI fix that pins the macOS job to Python 3.12. **Next on the 64 GB Mac:** [the guard check](implementation-notes/2026-11-30-39ab65a2-guard-check-request.md).
+
 **Implementation machine, 2026-11-27:** both Mac runs at `506502fc` passed; see [the 64 GB handoff](mac-results/run-506502fc-64gb/handoff.md) and [the 24 GB handoff](mac-results/run-506502fc-24gb/handoff.md). The 24 GB probe took 4–10 s per call, so `06be2c1a` probes once per worker process. PR #2322 is at `06be2c1a`, marked ready for review, with the Mac results in its description. The `macos` CI label needs a maintainer. Next: Dan's review and broker deploy, then the live worker rerun.
 
 **Implementation machine, 2026-11-26 (later):** the feature branch is at `506502fc` after council round 2. A Mac run is requested on both the 24 GB and the 64 GB Mac; see [the run request](implementation-notes/2026-11-26-506502fc-mac-run-request.md). It covers the new GPU probe, macOS worker tests and direct runs. No live worker until Dan deploys the broker.
