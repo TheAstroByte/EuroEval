@@ -1,0 +1,50 @@
+[
+  {
+    "sample_index": 8,
+    "started_at": 1796055167.081166,
+    "pids": [
+      75087,
+      75088
+    ],
+    "captures": [
+      {
+        "pid": 75087,
+        "bytes": 16761384,
+        "exit": 0,
+        "file": "c1-plugins-none-default.footprint-8-75087.txt"
+      },
+      {
+        "pid": 75088,
+        "bytes": 450053224,
+        "exit": 0,
+        "file": "c1-plugins-none-default.footprint-8-75088.txt"
+      }
+    ],
+    "ended_at": 1796055167.360673,
+    "footprint_mib": 445.18910217285156
+  },
+  {
+    "sample_index": 16,
+    "started_at": 1796055183.091558,
+    "pids": [
+      75087,
+      75088
+    ],
+    "captures": [
+      {
+        "pid": 75087,
+        "bytes": 16761384,
+        "exit": 0,
+        "file": "c1-plugins-none-default.footprint-16-75087.txt"
+      },
+      {
+        "pid": 75088,
+        "bytes": 716539536,
+        "exit": 0,
+        "file": "c1-plugins-none-default.footprint-16-75088.txt"
+      }
+    ],
+    "ended_at": 1796055183.49806,
+    "footprint_mib": 699.3302536010742
+  }
+]

@@ -1,0 +1,37 @@
+Started EuroEval run.
+
+Fetching model configurations:   0%|——————————| 0/1 [00:00<?, ?it/s][DEBUG] 2026-11-30 17:15:17 · Using the model cache directory '.euroeval_cache/model_cache/Qwen--Qwen3-0.6B' for the model 'Qwen/Qwen3-0.6B'.
+[DEBUG] 2026-11-30 17:15:20 · The model 'Qwen/Qwen3-0.6B#no-thinking' was identified by the VLLMModel benchmark module.
+
+Fetching model configurations: 100%|▰▰▰▰▰▰▰▰▰▰| 1/1 [00:04<00:00,  4.65s/it]
+
+Loading the model Qwen/Qwen3-0.6B...
+Traceback (most recent call last):
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/.venv/bin/euroeval", line 10, in <module>
+    sys.exit(benchmark())
+             ^^^^^^^^^^^
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/.venv/lib/python3.12/site-packages/click/core.py", line 1569, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/.venv/lib/python3.12/site-packages/click/core.py", line 1490, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/.venv/lib/python3.12/site-packages/click/core.py", line 1353, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/.venv/lib/python3.12/site-packages/click/core.py", line 907, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/src/euroeval/cli.py", line 384, in benchmark
+    benchmarker.benchmark(model=list(model), served_model=served_model)
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/src/euroeval/benchmarker.py", line 640, in benchmark
+    raise load_error
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/src/euroeval/benchmarker.py", line 1966, in _prepare_pending_benchmarks
+    loaded_model = load_model(
+                   ^^^^^^^^^^^
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/src/euroeval/model_loading.py", line 173, in load_model
+    model = model_class(
+            ^^^^^^^^^^^^
+  File "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2/src/euroeval/benchmark_modules/vllm.py", line 192, in __init__
+    raise NeedsSystemDependency(
+euroeval.exceptions.NeedsSystemDependency: The model you are trying to load requires `vllm-metal` to be installed. On macOS, vLLM needs the vllm-metal platform plugin installed and enabled to use the Apple GPU; without it, vLLM would evaluate on the CPU. Install EuroEval with the `generative` extra on Python 3.12, as vllm-metal is not yet available for newer Python versions (see https://github.com/EuroEval/EuroEval/issues/2329), and unset `VLLM_PLUGINS` and `VLLM_TARGET_DEVICE` if they are set.

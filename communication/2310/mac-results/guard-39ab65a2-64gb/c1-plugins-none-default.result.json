@@ -1,0 +1,14 @@
+{
+  "exit": 0,
+  "stop_reason": null,
+  "leftover_owned_pids": [],
+  "peak_pressure": 1,
+  "swap_delta_mib": 0.0,
+  "min_available_gib": 29.885147094726562,
+  "peak_footprint_mib": 699.3302536010742,
+  "started_at": 1796055150.970114,
+  "ended_at": 1796055195.213595,
+  "harness_error": null,
+  "cleanup_signals": [],
+  "footprints_are_independent": true
+}

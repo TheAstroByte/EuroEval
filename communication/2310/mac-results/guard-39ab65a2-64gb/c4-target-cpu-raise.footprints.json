@@ -1,0 +1,50 @@
+[
+  {
+    "sample_index": 8,
+    "started_at": 1796055300.482582,
+    "pids": [
+      75837,
+      75839
+    ],
+    "captures": [
+      {
+        "pid": 75837,
+        "bytes": 16728640,
+        "exit": 0,
+        "file": "c4-target-cpu-raise.footprint-8-75837.txt"
+      },
+      {
+        "pid": 75839,
+        "bytes": 403571792,
+        "exit": 0,
+        "file": "c4-target-cpu-raise.footprint-8-75839.txt"
+      }
+    ],
+    "ended_at": 1796055300.9170392,
+    "footprint_mib": 400.82972717285156
+  },
+  {
+    "sample_index": 16,
+    "started_at": 1796055316.535522,
+    "pids": [
+      75837,
+      75839
+    ],
+    "captures": [
+      {
+        "pid": 75837,
+        "bytes": 16728640,
+        "exit": 0,
+        "file": "c4-target-cpu-raise.footprint-16-75837.txt"
+      },
+      {
+        "pid": 75839,
+        "bytes": 727500456,
+        "exit": 0,
+        "file": "c4-target-cpu-raise.footprint-16-75839.txt"
+      }
+    ],
+    "ended_at": 1796055317.018144,
+    "footprint_mib": 709.7521743774414
+  }
+]

@@ -1,0 +1,4 @@
+euroeval 18.4.0.dev
+vllm 0.30.0+cpu
+vllm-metal 0.30.0
+mlx 0.32.1

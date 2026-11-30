@@ -1,0 +1,50 @@
+[
+  {
+    "sample_index": 8,
+    "started_at": 1796055211.479146,
+    "pids": [
+      75232,
+      75356
+    ],
+    "captures": [
+      {
+        "pid": 75232,
+        "bytes": 16712232,
+        "exit": 0,
+        "file": "c2-plugins-none-raise.footprint-8-75232.txt"
+      },
+      {
+        "pid": 75356,
+        "bytes": 450495592,
+        "exit": 0,
+        "file": "c2-plugins-none-raise.footprint-8-75356.txt"
+      }
+    ],
+    "ended_at": 1796055211.866295,
+    "footprint_mib": 445.56410217285156
+  },
+  {
+    "sample_index": 16,
+    "started_at": 1796055227.5365949,
+    "pids": [
+      75232,
+      75356
+    ],
+    "captures": [
+      {
+        "pid": 75232,
+        "bytes": 16712232,
+        "exit": 0,
+        "file": "c2-plugins-none-raise.footprint-16-75232.txt"
+      },
+      {
+        "pid": 75356,
+        "bytes": 735757992,
+        "exit": 0,
+        "file": "c2-plugins-none-raise.footprint-16-75356.txt"
+      }
+    ],
+    "ended_at": 1796055228.023156,
+    "footprint_mib": 717.6115264892578
+  }
+]

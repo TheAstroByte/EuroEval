@@ -1,0 +1,31 @@
+{
+  "cmd": [
+    "uv",
+    "--project",
+    "/Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2",
+    "run",
+    "euroeval",
+    "--model",
+    "Qwen/Qwen3-0.6B#no-thinking",
+    "--dataset",
+    "sst5",
+    "--zero-shot",
+    "--num-iterations",
+    "1",
+    "--evaluate-val-split",
+    "--force",
+    "--verbose",
+    "--requires-safetensors",
+    "--raise-errors"
+  ],
+  "pgid": 75837,
+  "harness_pid": 75833,
+  "baseline": {
+    "t": 1796055284.375144,
+    "available": 31961153536,
+    "swap_mib": 1514.44,
+    "pressure": 1
+  },
+  "started_at": 1796055284.380775,
+  "legacy_fraction_removed_if_present": false
+}

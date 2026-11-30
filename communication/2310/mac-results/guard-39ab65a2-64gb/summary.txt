@@ -1,0 +1,6 @@
+c1-plugins-none-default: PASS exit=0 stop=None message=True results=0 scored=False gpu=False pressure=1 swap_delta_mib=0
+c2-plugins-none-raise: PASS exit=1 stop=None message=True results=0 scored=False gpu=False pressure=1 swap_delta_mib=0
+c3-target-cpu-default: PASS exit=0 stop=None message=True results=0 scored=False gpu=False pressure=1 swap_delta_mib=0
+c4-target-cpu-raise: PASS exit=1 stop=None message=True results=0 scored=False gpu=False pressure=1 swap_delta_mib=0
+c5-normal-gpu: PASS exit=0 stop=None message=False results=1 scored=True gpu=True pressure=1 swap_delta_mib=0
+failures: none

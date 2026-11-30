@@ -1,0 +1,6 @@
+date: 2026-11-30T16:12:25Z
+chip: Apple M3 Max
+ram_bytes: 68719476736
+macos: 27.2.1 (26B131)
+commit: 39ab65a29a3ff8b53c8797c2cb9e4566ffb8b33e
+checkout: /Users/daniel/Developer/worktrees/EuroEval/2310-mac-run-39ab65a2

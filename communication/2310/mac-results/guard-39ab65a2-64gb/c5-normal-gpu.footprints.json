@@ -1,0 +1,544 @@
+[
+  {
+    "sample_index": 8,
+    "started_at": 1796055346.8803892,
+    "pids": [
+      76001,
+      76002
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-8-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 450053224,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-8-76002.txt"
+      }
+    ],
+    "ended_at": 1796055347.241913,
+    "footprint_mib": 445.14227294921875
+  },
+  {
+    "sample_index": 16,
+    "started_at": 1796055362.8921769,
+    "pids": [
+      76001,
+      76002
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-16-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 744654552,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-16-76002.txt"
+      }
+    ],
+    "ended_at": 1796055363.308274,
+    "footprint_mib": 726.0959930419922
+  },
+  {
+    "sample_index": 24,
+    "started_at": 1796055378.855042,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      76568
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-24-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 922535904,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-24-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10518960,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-24-76132.txt"
+      },
+      {
+        "pid": 76568,
+        "bytes": 181306184,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-24-76568.txt"
+      }
+    ],
+    "ended_at": 1796055379.233748,
+    "footprint_mib": 1078.6755828857422
+  },
+  {
+    "sample_index": 32,
+    "started_at": 1796055394.887894,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      76568
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-32-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 922535904,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-32-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10518960,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-32-76132.txt"
+      },
+      {
+        "pid": 76568,
+        "bytes": null,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-32-76568.txt"
+      }
+    ],
+    "ended_at": 1796055395.280307,
+    "footprint_mib": 905.7685317993164
+  },
+  {
+    "sample_index": 40,
+    "started_at": 1796055410.868844,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-40-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1114982584,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-40-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10518960,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-40-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 379651176,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-40-79592.txt"
+      }
+    ],
+    "ended_at": 1796055411.173562,
+    "footprint_mib": 1451.3635635375977
+  },
+  {
+    "sample_index": 48,
+    "started_at": 1796055426.925487,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-48-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1114998968,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-48-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10518960,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-48-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 763397872,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-48-79592.txt"
+      }
+    ],
+    "ended_at": 1796055427.89194,
+    "footprint_mib": 1817.3485565185547
+  },
+  {
+    "sample_index": 56,
+    "started_at": 1796055442.915074,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-56-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1129220280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-56-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-56-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 25956043472,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-56-79592.txt"
+      }
+    ],
+    "ended_at": 1796055444.084513,
+    "footprint_mib": 25856.458877563477
+  },
+  {
+    "sample_index": 64,
+    "started_at": 1796055458.942358,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-64-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1129908432,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-64-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-64-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 26211912664,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-64-79592.txt"
+      }
+    ],
+    "ended_at": 1796055460.011564,
+    "footprint_mib": 26101.13102722168
+  },
+  {
+    "sample_index": 72,
+    "started_at": 1796055474.9035552,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-72-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1168771352,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-72-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-72-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 25985928344,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-72-79592.txt"
+      }
+    ],
+    "ended_at": 1796055475.821842,
+    "footprint_mib": 25922.6781539917
+  },
+  {
+    "sample_index": 80,
+    "started_at": 1796055490.921624,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-80-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1168754968,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-80-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-80-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 25993022616,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-80-79592.txt"
+      }
+    ],
+    "ended_at": 1796055492.062957,
+    "footprint_mib": 25929.4281539917
+  },
+  {
+    "sample_index": 88,
+    "started_at": 1796055506.90055,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-88-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1193265456,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-88-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-88-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 26686803576,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-88-79592.txt"
+      }
+    ],
+    "ended_at": 1796055507.735504,
+    "footprint_mib": 26614.444259643555
+  },
+  {
+    "sample_index": 96,
+    "started_at": 1796055522.879122,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-96-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1193494832,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-96-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-96-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 27029098560,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-96-79592.txt"
+      }
+    ],
+    "ended_at": 1796055523.660119,
+    "footprint_mib": 26941.100944519043
+  },
+  {
+    "sample_index": 104,
+    "started_at": 1796055538.868955,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-104-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1193740568,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-104-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-104-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 27168772256,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-104-79592.txt"
+      }
+    ],
+    "ended_at": 1796055539.4772532,
+    "footprint_mib": 27074.538513183594
+  },
+  {
+    "sample_index": 112,
+    "started_at": 1796055554.860439,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-112-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1194445080,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-112-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-112-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 26926698656,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-112-79592.txt"
+      }
+    ],
+    "ended_at": 1796055555.6875808,
+    "footprint_mib": 26844.351013183594
+  },
+  {
+    "sample_index": 120,
+    "started_at": 1796055570.884359,
+    "pids": [
+      76001,
+      76002,
+      76132,
+      79592
+    ],
+    "captures": [
+      {
+        "pid": 76001,
+        "bytes": 16712280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-120-76001.txt"
+      },
+      {
+        "pid": 76002,
+        "bytes": 1195673904,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-120-76002.txt"
+      },
+      {
+        "pid": 76132,
+        "bytes": 10486192,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-120-76132.txt"
+      },
+      {
+        "pid": 79592,
+        "bytes": 26925830280,
+        "exit": 0,
+        "file": "c5-normal-gpu.footprint-120-79592.txt"
+      }
+    ],
+    "ended_at": 1796055571.967246,
+    "footprint_mib": 26844.694763183594
+  }
+]

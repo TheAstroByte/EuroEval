@@ -1,0 +1,50 @@
+[
+  {
+    "sample_index": 8,
+    "started_at": 1796055255.837481,
+    "pids": [
+      75639,
+      75640
+    ],
+    "captures": [
+      {
+        "pid": 75639,
+        "bytes": 16958016,
+        "exit": 0,
+        "file": "c3-target-cpu-default.footprint-8-75639.txt"
+      },
+      {
+        "pid": 75640,
+        "bytes": 403489896,
+        "exit": 0,
+        "file": "c3-target-cpu-default.footprint-8-75640.txt"
+      }
+    ],
+    "ended_at": 1796055256.188092,
+    "footprint_mib": 400.97037506103516
+  },
+  {
+    "sample_index": 16,
+    "started_at": 1796055271.9077508,
+    "pids": [
+      75639,
+      75640
+    ],
+    "captures": [
+      {
+        "pid": 75639,
+        "bytes": 16958016,
+        "exit": 0,
+        "file": "c3-target-cpu-default.footprint-16-75639.txt"
+      },
+      {
+        "pid": 75640,
+        "bytes": 712427104,
+        "exit": 0,
+        "file": "c3-target-cpu-default.footprint-16-75640.txt"
+      }
+    ],
+    "ended_at": 1796055272.256256,
+    "footprint_mib": 695.5958557128906
+  }
+]
