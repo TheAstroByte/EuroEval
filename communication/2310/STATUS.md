@@ -22,6 +22,8 @@ The Mac then ran A2–A4 at the exact same commit with a fresh `u=0.5983` (avail
 
 ## Next action
 
+**Implementation machine, 2026-12-01:** the guard check passed on the 64 GB Mac. The PR description is updated, the inline P2 thread and Dan's review have replies, and #2310 has the updated follow-up list. The PR head is `47ebd5ce`, Dan's merge of #2332. On that head, `pytest-macos` has one flaky failure in the redirect-credential test, which this PR doesn't touch; Dan is asked to rerun it. Re-requesting his review needs maintainer rights. **Waiting on Dan:** his re-review; whether live acceptance runs on a preview deployment before the merge or on a deploy together with it; and who runs the CUDA regression.
+
 **Implementation machine, 2026-11-30:** Dan reviewed #2322 with "changes requested". He settled all decisions: a 24 h decline TTL, Python 3.12 only (3.13+ in #2329), and manual Docker runs stay eligible as `unattested`. He ported the broker to the native Python API and asked for one fix, now in `8d9deb3a`: plain `euroeval` on a Mac refuses vLLM's CPU fallback. The branch is at `39ab65a2`, plus a CI fix that pins the macOS job to Python 3.12. **Next on the 64 GB Mac:** [the guard check](implementation-notes/2026-11-30-39ab65a2-guard-check-request.md).
 
 **64 GB Mac, 2026-11-30:** guard check at `39ab65a2` passed all five cases (script exit 0; c1–c4 refuse with the guard message, c5 scores one sst5 result on GPU) — see [mac-results/guard-39ab65a2-64gb/handoff.md](mac-results/guard-39ab65a2-64gb/handoff.md); results staged only, root to review and publish.
